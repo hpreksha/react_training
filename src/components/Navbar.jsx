@@ -41,6 +41,16 @@ function Navbar() {
                 Hooks
             </Link>
           </li>
+          <li className='nav-item'>
+            <Link to="/lazy-loading" className="nav-link">
+                Lazy Loading
+            </Link>
+          </li>
+          <li className='nav-item'>
+            <Link to="/tanstack-query" className="nav-link">
+                TanStack Query
+            </Link>
+          </li>
         </ul>
       </div>
     </nav>

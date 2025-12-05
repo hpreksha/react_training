@@ -7,6 +7,8 @@ import Props from './pages/02.Props'
 import States from './pages/03.States'
 import ReactLifecycleMethods from './pages/04.ReactLifecycleMethods'
 import Hooks from "./pages/05.Hooks"
+import LazyLoading from './pages/09.LazyLoading'
+import TanStackQuery from './pages/10.TanStackQuery'
 
 function App() {
   return (
@@ -20,6 +22,8 @@ function App() {
         <Route path="/states" element={<States />} />
         <Route path="/react-lifecycle-methods" element={<ReactLifecycleMethods />} />
         <Route path="/hooks" element={<Hooks />} />
+        <Route path="/lazy-loading" element={<LazyLoading />} />
+        <Route path="/tanstack-query" element={<TanStackQuery />} />
       </Routes>
     </Router>
   )
