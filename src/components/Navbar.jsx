@@ -51,6 +51,11 @@ function Navbar() {
                 TanStack Query
             </Link>
           </li>
+          <li className='nav-item'>
+            <Link to="/redux" className="nav-link">
+                Redux
+            </Link>
+          </li>
         </ul>
       </div>
     </nav>

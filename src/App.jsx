@@ -9,6 +9,7 @@ import ReactLifecycleMethods from './pages/04.ReactLifecycleMethods'
 import Hooks from "./pages/05.Hooks"
 import LazyLoading from './pages/09.LazyLoading'
 import TanStackQuery from './pages/10.TanStackQuery'
+import Redux from './pages/11.Redux'
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
         <Route path="/hooks" element={<Hooks />} />
         <Route path="/lazy-loading" element={<LazyLoading />} />
         <Route path="/tanstack-query" element={<TanStackQuery />} />
+        <Route path="/redux" element={<Redux />} />
       </Routes>
     </Router>
   )
